@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T00:38:47.958822Z",
+  "updated_utc": "2026-12-23T02:24:23.168279Z",
   "sources": {
     "pegelonline": "https://www.pegelonline.wsv.de/",
     "viadonau": "https://www.viadonau.org/en/economy/services-transport-planning/water-levels",
@@ -7,14 +7,14 @@
   },
   "germany": {
     "kaub": {
-      "value_cm": 150.0,
-      "timestamp": "2026-12-23T01:30:00+01:00",
+      "value_cm": 151.0,
+      "timestamp": "2026-12-23T03:15:00+01:00",
       "station": "KAUB"
     },
     "wuerzburg": null,
     "pfelling": {
-      "value_cm": 318.0,
-      "timestamp": "2026-12-23T01:30:00+01:00",
+      "value_cm": 317.0,
+      "timestamp": "2026-12-23T03:15:00+01:00",
       "station": "PFELLING"
     }
   },
@@ -24,14 +24,14 @@
       "hour_change_cm": 0.0
     },
     "kienstock": {
-      "value_cm": 218.0,
-      "hour_change_cm": -1.0
+      "value_cm": 213.0,
+      "hour_change_cm": -3.0
     },
     "wildungsmauer": {
       "value_cm": 194.0,
-      "hour_change_cm": 1.0
+      "hour_change_cm": 0.0
     },
-    "source_time": "12/23/2026 1:27 AM"
+    "source_time": "12/23/2026 3:12 AM"
   },
   "viking": {
     "checked": false
@@ -44,24 +44,24 @@
     "position_time": "2026-12-22T20:46:16Z",
     "coordinate_quality": "live_machine_readable",
     "coordinate_source": "ShipFinder (timestamp treated as UTC)",
-    "coordinate_note": "AIS report age 3.9 hours; not continuous GPS.",
+    "coordinate_note": "AIS report age 5.6 hours; not continuous GPS.",
     "source": "https://www.shipfinder.com/ship/detail/mmsi/269057517",
-    "age_hours": 3.9,
+    "age_hours": 5.6,
     "feed_errors": [
       "ais_shipfinder: AIS observation timestamp invalid or older than 30 days",
       "ais_aprs: APRS vessel identity mismatch",
       "ais_trackipi: HTTP Error 403: Forbidden"
     ],
-    "verification_time_utc": "2026-12-23T00:38:50.796735Z",
+    "verification_time_utc": "2026-12-23T02:24:25.813165Z",
     "fresh_within_2_hours": false,
     "marine_traffic_url": "https://www.marinetraffic.com/en/ais/home/shipid:3227728/zoom:14"
   },
   "ship_egdir": {
     "checked": true,
     "mmsi": "269057766",
-    "latitude": 52.27783,
-    "longitude": 5.02107,
-    "position_time": "2026-12-23T00:38:00Z",
+    "latitude": 52.37832,
+    "longitude": 4.91674,
+    "position_time": "2026-12-23T02:23:00Z",
     "coordinate_quality": "live_machine_readable",
     "coordinate_source": "MyShipTracking dated AIS",
     "coordinate_note": "AIS report age 0.0 hours; not continuous GPS.",
@@ -72,7 +72,7 @@
       "ais_aprs: APRS vessel identity mismatch",
       "ais_trackipi: HTTP Error 403: Forbidden"
     ],
-    "verification_time_utc": "2026-12-23T00:38:50.841997Z",
+    "verification_time_utc": "2026-12-23T02:24:26.188317Z",
     "fresh_within_2_hours": true
   },
   "errors": [

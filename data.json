@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27T10:21:56.754624Z",
+  "updated_utc": "2026-12-27T12:25:26.786335Z",
   "sources": {
     "pegelonline": "https://www.pegelonline.wsv.de/",
     "viadonau": "https://www.viadonau.org/en/economy/services-transport-planning/water-levels",
@@ -7,31 +7,31 @@
   },
   "germany": {
     "kaub": {
-      "value_cm": 147.0,
-      "timestamp": "2026-12-27T11:15:00+01:00",
+      "value_cm": 150.0,
+      "timestamp": "2026-12-27T13:15:00+01:00",
       "station": "KAUB"
     },
     "wuerzburg": null,
     "pfelling": {
-      "value_cm": 443.0,
-      "timestamp": "2026-12-27T11:15:00+01:00",
+      "value_cm": 436.0,
+      "timestamp": "2026-12-27T13:15:00+01:00",
       "station": "PFELLING"
     }
   },
   "austria": {
     "achleiten": {
-      "value_cm": 356.0,
-      "hour_change_cm": 1.0
+      "value_cm": 353.0,
+      "hour_change_cm": -2.0
     },
     "kienstock": {
-      "value_cm": 424.0,
-      "hour_change_cm": -7.0
+      "value_cm": 416.0,
+      "hour_change_cm": -3.0
     },
     "wildungsmauer": {
-      "value_cm": 424.0,
-      "hour_change_cm": -4.0
+      "value_cm": 415.0,
+      "hour_change_cm": -5.0
     },
-    "source_time": "12/27/2026 11:12 AM"
+    "source_time": "12/27/2026 1:12 PM"
   },
   "viking": {
     "checked": false
@@ -39,9 +39,9 @@
   "ship": {
     "checked": true,
     "mmsi": "269057517",
-    "latitude": 50.56976,
-    "longitude": 7.2709,
-    "position_time": "2026-12-27T10:20:00Z",
+    "latitude": 50.84734,
+    "longitude": 6.98672,
+    "position_time": "2026-12-27T12:23:00Z",
     "coordinate_quality": "live_machine_readable",
     "coordinate_source": "MyShipTracking dated AIS",
     "coordinate_note": "AIS report age 0.0 hours; not continuous GPS.",
@@ -52,7 +52,7 @@
       "ais_aprs: APRS vessel identity mismatch",
       "ais_trackipi: HTTP Error 403: Forbidden"
     ],
-    "verification_time_utc": "2026-12-27T10:21:58.689769Z",
+    "verification_time_utc": "2026-12-27T12:25:29.742543Z",
     "fresh_within_2_hours": true,
     "marine_traffic_url": "https://www.marinetraffic.com/en/ais/home/shipid:3227728/zoom:14"
   },
@@ -64,15 +64,15 @@
     "position_time": "2026-12-24T12:41:00Z",
     "coordinate_quality": "historical_timestamped",
     "coordinate_source": "MyShipTracking dated AIS",
-    "coordinate_note": "AIS report age 69.7 hours; not continuous GPS.",
+    "coordinate_note": "AIS report age 71.7 hours; not continuous GPS.",
     "source": "https://myshiptracking.com/vessels/viking-egdir-mmsi-269057766-imo-0",
-    "age_hours": 69.7,
+    "age_hours": 71.7,
     "feed_errors": [
       "ais_shipfinder: AIS observation timestamp invalid or older than 30 days",
       "ais_aprs: APRS vessel identity mismatch",
       "ais_trackipi: HTTP Error 403: Forbidden"
     ],
-    "verification_time_utc": "2026-12-27T10:21:58.731488Z",
+    "verification_time_utc": "2026-12-27T12:25:29.778056Z",
     "fresh_within_2_hours": false
   },
   "errors": [
